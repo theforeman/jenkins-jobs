@@ -151,7 +151,7 @@ pipeline {
         }
 
         failure {
-            notifyDiscourse(env, "${project_name} source release pipeline failed:", currentBuild.description)
+            notifyDiscourse(env, "@katello-pipeline ${project_name} source release pipeline failed:", currentBuild.description)
         }
 
         cleanup {

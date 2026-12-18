@@ -146,7 +146,7 @@ pipeline {
     }
     post {
         failure {
-            notifyDiscourse(env, "Katello ${katello_version} pipeline failed:", currentBuild.description)
+            notifyDiscourse(env, "@katello-pipeline Katello ${katello_version} pipeline failed:", currentBuild.description)
         }
     }
 }
